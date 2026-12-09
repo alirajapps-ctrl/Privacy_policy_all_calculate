@@ -1,0 +1,115 @@
+ All Calculate Privacy Policy
+☀ Theme 🖨 Print ☰ Sections
+Android App: com.aj.allcalculate Effective Date: [Confirm Date — Drafted Dec 9, 2026]
+All Calculate – Privacy Policy
+This Privacy Policy explains what information the All Calculate Android application accesses, stores locally, or shares through third-party SDKs integrated into the app, and outlines the privacy controls available to you.
+
+Developer Account / Cloud
+None Required
+No sign-in, no user accounts, and no developer-hosted calculation servers.
+
+Calculations & Settings
+Stored On Device
+History, favorites, preferences, and reward stars remain in local storage.
+
+Camera Scanner (OCR)
+On-Device ML Kit
+Optional Camera permission & Photo Picker process math images offline.
+
+Advertising SDK
+Unity Ads Only
+Unity Ads is integrated (AdMob is not used). Includes in-app consent choice.
+
+Publisher Pre-Publication Confirmation Notice
+To avoid inventing any privacy practices, items that depend on your legal identity, Play Console settings, or Unity Dashboard configuration are explicitly flagged with Confirm Before Publishing. Review and replace placeholders before publishing this page publicly.
+
+Checklist (0/6)
+Contents
+1. Overview & Scope
+2. Information Collected & Use
+3. App Permissions
+4. Data Storage & Security
+5. Advertising (Unity Ads)
+6. Third-Party Services
+7. Children's Privacy
+8. Data Deletion & User Rights
+9. Policy Updates
+10. Contact Us
+1. Overview & Scope
+This Privacy Policy applies to the All Calculate Android application (package ID: com.aj.allcalculate), published by [Your Name or Company Name] Confirm Before Publishing.
+
+All Calculate provides Basic, Scientific, and Programmer calculators, an offline symbolic step-by-step math solver, graphing utilities, 10 everyday conversion/financial tools, local calculation history, and a camera/photo math scanner.
+
+We do not require you to create an account, and we do not collect your name, phone number, physical address, or email address inside the app.
+
+2. Information the App Collects & How It Is Used
+Based on the app's functionality, data handled by All Calculate falls into two categories:
+
+A. Data Stored Locally on Your Device (Never Sent to Developer Servers)
+Calculation History & Favorites: Expressions, calculated results, calculator categories, favorite flags, and timestamps are saved in an on-device Room SQLite database (all_calculate_database) solely so you can review, reload, favorite, or delete your past calculations.
+App Preferences & Consent Settings: Your chosen theme (System/Dark/Light), angle unit (DEG/RAD), scientific notation mode, reduced-motion setting, Unity Ads privacy consent choice, and optional rewarded-ad bonus star counter are stored locally via Jetpack DataStore (all_calculate_prefs).
+Math Scanner Inputs (Camera Frames & Selected Photos): When you use the optional Math Scanner, camera frames or photos you choose through Android's Photo Picker are processed locally on your device to recognize mathematical text. The app does not upload your photos or camera frames to any developer server.
+B. Data Processed Automatically by Integrated Third-Party Advertising SDKs
+Device, Network & Advertising Data (Unity Ads): When your device is connected to the internet and Unity Ads is initialized, the Unity Ads SDK may collect technical and advertising information—such as your Android Advertising ID, IP address, device model, OS version, app version, network connection type, approximate location inferred from IP, and ad impression/click/completion events—to deliver and measure advertisements and prevent fraud.
+3. App Permissions & Why They Are Requested
+Permission	When Requested	Purpose
+CAMERA (Optional)	Runtime prompt only if you choose Camera scanning	Captures live frames for offline ML Kit math expression recognition. You can deny this permission and still use the Photo Picker or type expressions manually.
+INTERNET	Install-time (network access)	Allows the Unity Ads SDK to request and display Banner, Interstitial, and Rewarded advertisements when online. Core calculators work offline.
+ACCESS_NETWORK_STATE	Install-time	Detects online/offline connectivity so the app pauses ad requests when offline and resumes when connected.
+AD_ID (SDK Manifest Merge)	Merged by Unity Ads SDK	Allows Unity Ads to access the Google Advertising ID (subject to your Android privacy settings and in-app consent preference).
+Note: All Calculate uses Android's zero-permission Photo Picker (PickVisualMedia) when you choose an image from your gallery, so broad external storage/media permissions are not requested.
+
+4. Data Storage, Retention & Security
+Local App Sandbox: Calculation history and preferences reside inside Android's private application storage directory on your device until you clear them in the app, clear app storage in Android settings, or uninstall All Calculate.
+Android Device Backup: The app manifest currently declares android:allowBackup="true". If Android Auto Backup is enabled on your device, Android may back up local app data to your personal Google account backup storage. Confirm Before Publishing: Verify whether Android Auto Backup will remain enabled or be restricted/disabled in production
+Transport & SDK Security: All network communication initiated by the Unity Ads SDK uses standard encrypted HTTPS/TLS connections. While reasonable technical safeguards are used, no method of electronic storage or internet transmission is 100% secure.
+Retention by Third Parties: Data collected directly by Unity Ads is retained according to Unity Technologies' data retention policies.
+5. Advertising & Consent Choices (Unity Ads)
+All Calculate uses Unity Ads (provided by Unity Technologies) to support free features. Google AdMob is not integrated into this app.
+
+Ad Formats Integrated: Banner ads (at the bottom of the main workspace), Interstitial ads (shown at natural navigation breaks with frequency and cooldown limits, never interrupting active calculations), and optional Rewarded Video ads (triggered only when you tap to watch an ad for bonus stars).
+In-App Privacy & Ad Preferences: On first launch, All Calculate prompts you to choose between Allow Personalized ads or Non-Personalized Only ads. Your selection is passed to Unity Ads via GDPR/privacy consent metadata (gdpr.consent and privacy.consent). You can update this preference anytime in Settings > Personalized Ads Consent.
+What Personalized vs. Non-Personalized Means: If you allow personalized ads, Unity Ads and its partners may use device identifiers and behavioral signals to show more relevant ads. If you choose non-personalized ads, ads may still use contextual data and limited technical signals (such as IP address or fraud-prevention identifiers) as described in Unity's privacy documentation.
+Confirm Before Publishing: Verify in your Unity Ads Dashboard (Game ID: 800495295) that GDPR/US State Privacy laws, age/COPPA restrictions, and any ad-partner configurations match your published Google Play Data Safety form and privacy disclosures.
+6. Third-Party Services & Privacy Policies
+The following third-party SDKs are integrated in All Calculate's current build:
+
+Unity Ads (Unity Technologies)
+Serves Banner, Interstitial, and Rewarded Video ads when the device is online.
+
+Read Unity Privacy Policy →
+Google ML Kit Text Recognition (On-Device)
+Used locally inside the Camera Scanner to parse printed/handwritten math expressions offline.
+
+Read Google Privacy Policy →
+Confirm Before Publishing Verify whether Google Play's Data Safety section requires declaring ML Kit SDK diagnostic/model telemetry based on your bundled vs. thin ML Kit dependency.
+
+Note: Firebase Analytics, Firebase Crashlytics, Firebase Auth, Cloud Firestore, and Google AdMob are not active in this version of All Calculate.
+
+7. Children's Privacy
+All Calculate is a general-purpose utility and is not directed to children under the age of 13 (or the applicable age of digital consent in your country or region, such as 16 in certain EEA jurisdictions). Confirm Before Publishing: Verify target age audience in Google Play Console
+
+We do not knowingly collect personally identifiable contact information (such as names or email addresses) from children. If you are a parent or legal guardian and believe your child has encountered inappropriate personalized advertising or provided personal information, please switch off personalized ads in Settings > Personalized Ads Consent, adjust device advertising settings, or contact us using the contact section below.
+
+Confirm Before Publishing: If you choose to include children under 13 in your Google Play Target Audience or Google Play Families program, you must configure Unity Ads as child-directed (COPPA) and disable personalized ads before release.
+8. Data Deletion & Your Privacy Rights
+You stay in control of your local data and advertising preferences at all times:
+
+How to Delete Local Calculation History & App Data −
+Inside the App: Open History & Favorites to delete individual entries or tap the Clear History button to remove non-favorite or all saved calculations.
+Via Android Device Settings: Go to Settings > Apps > All Calculate > Storage & cache > Clear storage / Clear data to permanently erase the local Room database and DataStore preferences.
+Uninstalling: Uninstalling All Calculate deletes all locally stored app sandbox data from your device.
+How to Withdraw Ad Consent or Limit Ad Tracking +
+Regional Privacy Rights (GDPR / EEA / UK & US State Laws) +
+9. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time to reflect changes in All Calculate's features, third-party SDK integrations, or applicable legal requirements. Any updates will be posted on this page with an updated effective date.
+
+10. Contact Us
+If you have questions, feedback, or privacy/data deletion inquiries regarding All Calculate, please contact the developer:
+
+Developer / Publisher [Your Name or Company Name] Confirm
+Contact Email [Your Email Address] Copy
+Location / Jurisdiction [Your Country / Jurisdiction] Confirm
+© 2026 All Calculate ([Your Name or Company Name]). All rights reserved.
+
+Back to top ↑
